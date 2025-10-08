@@ -1,0 +1,5 @@
+# Virtualenvs
+.venv/
+venv/
+env/
+.env
